@@ -1,5 +1,5 @@
-var clicks = 0; 
-var count = document.getElementById("clicks");
+let clicks = 0; 
+let count = document.getElementById("clicks");
 function displayClicks(){
   count.innerHTML = clicks;
 }
