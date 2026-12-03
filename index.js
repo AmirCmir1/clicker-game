@@ -3,7 +3,7 @@ let count = document.getElementById("clicks");
 function displayClicks(){
   count.innerHTML = clicks;
 }
-function click(){
+function clickButton(){
   clicks += 1;
   displayClicks()
 }
