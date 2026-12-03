@@ -1,11 +1,36 @@
-let clicks = 0; 
-let count = document.getElementById("clicks");
-let button = document.getElementById("click-button");
-function displayClicks(){
-  count.innerHTML = "Clicks: " + clicks;
+let clickCount = document.getElementById("clicks");
+let clickButton = document.getElementById("click-button");
+let upgrade1Button = document.getElementById("upgrade-1");
+let upgrade2Button = document.getElementById("upgrade-2");
+let upgrade1Cost = 50;
+let upgrade2Cost = 100;
+let upgrade1 = 0;
+let upgrade2 = 1;
+let clicks = 0;
+let clickGain = (1 + upgrade1) * upgrade2;
+
+function displayClicks() {
+  clickCount.innerHTML = "Clicks: " + clicks;
 }
-function updateClicks(){
-  clicks += 1;
-  displayClicks()
+function updateClicks() {
+  clicks += clickCount;
+  displayClicks();
 }
-button.addEventListener("click", updateClicks);
+function upgrade1() {
+  if (clicks >= upgrade1Cost) {
+    upgrade1++;
+    clicks -= upgrade1Cost;
+    upgrade1Cost += 100
+  }
+}
+function upgrade2() {
+  if (clicks >= upgrade2Cost) {
+    upgrade2++;
+    clicks -= upgrade1Cost;
+    upgrade1Cost *= 4
+  }
+}
+
+clickButton.addEventListener("click", updateClicks);
+upgrade1Button.addEventListener("click", upgrade1);
+upgrade2Button.addEventListener("click", upgrade2);
