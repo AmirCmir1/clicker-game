@@ -10,7 +10,7 @@ let clicks = 0;
 let clickGain = (1 + upgrade1) * upgrade2;
 
 function displayClicks() {
-  clickCount.innerHTML = "Clicks: " + clicks;
+  clickCount.innerHTML = `Clicks: ${clicks}`;
 }
 function updateClicks() {
   clicks += clickCount;
@@ -21,7 +21,7 @@ function upgrade1() {
     upgrade1++;
     clicks -= upgrade1Cost;
     upgrade1Cost += 100;
-    upgrade1Button.innerHTML = "
+    upgrade1Button.innerHTML = `Buy Upgrade 1 for ${upgrade1Cost} (Increments the amount you get from one click)`
   }
 }
 function upgrade2() {
