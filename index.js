@@ -29,6 +29,7 @@ function upgrade2() {
     upgrade2++;
     clicks -= upgrade1Cost;
     upgrade1Cost *= 4;
+    upgrade2Button.innerHTML = `Buy Upgrade 2 for ${upgrade2Cost} (Doubles the amount you get from one click)`
   }
 }
 
