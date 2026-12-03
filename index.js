@@ -13,7 +13,7 @@ function displayClicks() {
   clickCount.innerHTML = `Clicks: ${clicks}`;
 }
 function updateClicks() {
-  clicks += clickCount;
+  clicks += clickGain;
   displayClicks();
 }
 function upgrade1() {
