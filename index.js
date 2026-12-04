@@ -1,4 +1,4 @@
-const clickCount = document.getElementById("clicks");
+const clickCount = document.getElementById("click-count");
 const clickButton = document.getElementById("click-button");
 const upgrade1Button = document.getElementById("upgrade-1");
 const upgrade2Button = document.getElementById("upgrade-2");
@@ -13,7 +13,7 @@ function displayClicks() {
   clickCount.innerHTML = `Clicks: ${clicks}`;
 }
 function updateClicks() {
-  clicks += 1;
+  clicks += clickGain;
   displayClicks();
 }
 function upgrade1() {
