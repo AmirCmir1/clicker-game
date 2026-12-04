@@ -34,5 +34,3 @@ function upgrade2() {
 }
 
 clickButton.addEventListener("click", updateClicks);
-upgrade1Button.addEventListener("click", upgrade1);
-upgrade2Button.addEventListener("click", upgrade2);
