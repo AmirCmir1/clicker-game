@@ -20,16 +20,16 @@ function buyUpgrade1() {
     upgrade1 += 1;
     clicks -= upgrade1Cost;
     upgrade1Cost += 100;
-    upgrade1Button.textContent = `Buy Upgrade 1 for ${upgrade1Cost} (Increments the amount you get from one click)`
+    upgrade1Button.textContent = `Buy Upgrade 1 for ${upgrade1Cost} (Increments the amount you get from one click.)`
     displayClicks();
   }
 }
 function buyUpgrade2() {
   if (clicks >= upgrade2Cost) {
-    upgrade2 += 1;
+    upgrade2 *= 2;
     clicks -= upgrade2Cost;
     upgrade2Cost *= 4;
-    upgrade2Button.textContent = `Buy Upgrade 2 for ${upgrade2Cost} (Doubles the amount you get from one click)`
+    upgrade2Button.textContent = `Buy Upgrade 2 for ${upgrade2Cost} (Doubles the amount you get from one click, doubling again every upgrade.)`
     displayClicks();
   }
 }
