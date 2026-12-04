@@ -7,13 +7,12 @@ let upgrade2Cost = 200;
 let upgrade1 = 0;
 let upgrade2 = 1;
 let clicks = 0;
-let clickGain = (1 + upgrade1) * upgrade2;
 
 function displayClicks() {
   clickCount.textContent = `Clicks: ${clicks}`;
 }
 function updateClicks() {
-  clicks += clickGain;
+  clicks = (1 + upgrade1) * upgrade2;
   displayClicks();
 }
 function buyUpgrade1() {
