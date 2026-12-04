@@ -12,7 +12,7 @@ function displayClicks() {
   clickCount.textContent = `Clicks: ${clicks}`;
 }
 function updateClicks() {
-  clicks = (1 + upgrade1) * upgrade2;
+  clicks += (1 + upgrade1) * upgrade2;
   displayClicks();
 }
 function buyUpgrade1() {
