@@ -36,5 +36,5 @@ function buyUpgrade2() {
 }
 
 clickButton.addEventListener("click", updateClicks);
-upgrade1Button.addEventListener("click", upgrade1);
-upgrade2Button.addEventListener("click", upgrade2);
+upgrade1Button.addEventListener("click", buyUpgrade1);
+upgrade2Button.addEventListener("click", buyUpgrade2);
