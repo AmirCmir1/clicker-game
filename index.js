@@ -18,7 +18,7 @@ function updateClicks() {
 }
 function buyUpgrade1() {
   if (clicks >= upgrade1Cost) {
-    upgrade1++;
+    upgrade1 += 1;
     clicks -= upgrade1Cost;
     upgrade1Cost += 100;
     upgrade1Button.textContent = `Buy Upgrade 1 for ${upgrade1Cost} (Increments the amount you get from one click)`
@@ -27,7 +27,7 @@ function buyUpgrade1() {
 }
 function buyUpgrade2() {
   if (clicks >= upgrade2Cost) {
-    upgrade2++;
+    upgrade2 += 1;
     clicks -= upgrade2Cost;
     upgrade2Cost *= 4;
     upgrade2Button.textContent = `Buy Upgrade 2 for ${upgrade2Cost} (Doubles the amount you get from one click)`
